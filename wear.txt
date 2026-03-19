@@ -1,0 +1,2 @@
+Wearable health sensors
+miband contains the pulse sensor
